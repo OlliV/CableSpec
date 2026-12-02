@@ -2,6 +2,8 @@
 
 A macOS app that shows what your USB-C cables can actually do: data speed, power rating, video and Thunderbolt support, length, and USB-IF certification. It reads them from the cable's e-marker chip. It also shows what's on the other end, the live link speed, and power flowing in or out of each port.
 
+![CableSpec showing an e-marked 5 Gbps / 60 W cable connected to an external SSD](docs/screenshot.jpg)
+
 ## Build
 
 Needs only the Xcode Command Line Tools (macOS 14+, Apple silicon).
